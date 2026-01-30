@@ -24,7 +24,7 @@ jobs:
     - name: Install dependencies
       run: npm ci
 
-    - name: Build project (Next.js)
+    - name: Build trezoa (Next.js)
       run: npm run build
 
     - name: Generate Cloudflare Pages artifacts (Next on Pages)
@@ -35,4 +35,4 @@ jobs:
       with:
         apiToken: ${{ secrets.CF_PAGES_TOKEN }}
         command: |
-          pages deploy ./.vercel/output/static --project-name="fortune-cookie"
+          pages deploy ./.vercel/output/static --trezoa-name="fortune-cookie"

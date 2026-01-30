@@ -31,9 +31,9 @@ npm install
 
 ### 2. Set up Supabase
 
-1. Create a new Supabase project at [supabase.com](https://supabase.com)
+1. Create a new Supabase trezoa at [supabase.com](https://supabase.com)
 2. Go to SQL Editor and run the contents of `supabase-schema.sql`
-3. Get your project URL and anon key from Settings > API
+3. Get your trezoa URL and anon key from Settings > API
 
 ### 3. Environment Variables
 

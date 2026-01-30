@@ -14,7 +14,7 @@ SUPABASE_SERVICE_ROLE_KEY=your_supabase_service_role_key
 ### Example for Vercel:
 ```bash
 NEXT_PUBLIC_APP_URL=https://cookie.neonevm.org
-NEXT_PUBLIC_SUPABASE_URL=https://your-project.supabase.co
+NEXT_PUBLIC_SUPABASE_URL=https://your-trezoa.supabase.co
 SUPABASE_SERVICE_ROLE_KEY=your_service_role_key
 ```
 
