@@ -144,7 +144,7 @@ export default function Home() {
         </div>
 
         {/* Form */}
-        <div className="neon-card">
+        <div className="trezoaneon-card">
           {!fortune ? (
             <form onSubmit={handleSubmit} className="space-y-4">
               <div>
@@ -174,7 +174,7 @@ export default function Home() {
               <button
                 type="submit"
                 disabled={loading || !handle.trim()}
-                className="w-full py-3 neon-button disabled:from-gray-600 disabled:to-gray-700 disabled:cursor-not-allowed"
+                className="w-full py-3 trezoaneon-button disabled:from-gray-600 disabled:to-gray-700 disabled:cursor-not-allowed"
               >
                 {loading ? (
                   <div className="flex items-center justify-center">
@@ -219,7 +219,7 @@ export default function Home() {
                 <div className="flex flex-row gap-2 w-full max-sm:justify-center max-sm:flex-col max-sm:w-full">
                   <button
                     onClick={handleCopyImage}
-                    className="flex items-center justify-center gap-2 neon-button-secondary"
+                    className="flex items-center justify-center gap-2 trezoaneon-button-secondary"
                   >
                     {copied ? 'Copied!' : 'Copy'}
                     <svg stroke="currentColor" fill="none" strokeWidth="2" viewBox="0 0 24 24" strokeLinecap="round" strokeLinejoin="round" className="size-4" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg">
@@ -229,7 +229,7 @@ export default function Home() {
                   </button>
                   <button
                     onClick={handleShare}
-                    className="flex items-center justify-center gap-2 neon-button-secondary"
+                    className="flex items-center justify-center gap-2 trezoaneon-button-secondary"
                   >
                     Share on 
                     <svg stroke="currentColor" fill="currentColor" strokeWidth="0" viewBox="0 0 512 512" className="size-4 -ml-px" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg">
@@ -253,24 +253,24 @@ export default function Home() {
           )}
         </div>
         
-        {/* Powered by Neon EVM */}
+        {/* Powered by Trezoaneon EVM */}
         <div className="text-center mt-8">
-          <p className="text-white/60 text-sm">Powered by Neon EVM</p>
+          <p className="text-white/60 text-sm">Powered by Trezoaneon EVM</p>
         </div>
       </div>
       
-      {/* Neon Logo - Bottom Right */}
+      {/* Trezoaneon Logo - Bottom Right */}
       <div className="fixed bottom-6 right-6 z-50">
         <a 
           href="https://neonevm.org/" 
           target="_blank" 
           rel="noopener noreferrer"
           className="block w-12 h-12 bg-white/10 backdrop-blur-sm rounded-xl border border-white/20 p-2 hover:bg-white/20 transition-all duration-200 hover:scale-105"
-          title="Visit Neon EVM"
+          title="Visit Trezoaneon EVM"
         >
           <img 
             src="/NeonEVM_Pink-Sign.png"
-            alt="Neon EVM" 
+            alt="Trezoaneon EVM" 
             className="w-full h-full object-contain"
             onError={(e) => {
               console.error('Logo failed to load:', e);

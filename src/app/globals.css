@@ -1,15 +1,15 @@
 @import "tailwindcss";
 
 @theme {
-  --color-neon-fuchsia: #FF00AA;
-  --color-neon-purple: #E200F1;
-  --color-neon-violet: #8e1cf1;
-  --color-neon-light-pink: #ff86ff;
-  --color-neon-dark-violet: #6710dd;
-  --color-neon-green: #24e4b3;
-  --color-neon-dark-purple: #bc11e1;
-  --color-neon-blue: #340ceb;
-  --color-neon-light-green: #73fdea;
+  --color-trezoaneon-fuchsia: #FF00AA;
+  --color-trezoaneon-purple: #E200F1;
+  --color-trezoaneon-violet: #8e1cf1;
+  --color-trezoaneon-light-pink: #ff86ff;
+  --color-trezoaneon-dark-violet: #6710dd;
+  --color-trezoaneon-green: #24e4b3;
+  --color-trezoaneon-dark-purple: #bc11e1;
+  --color-trezoaneon-blue: #340ceb;
+  --color-trezoaneon-light-green: #73fdea;
   
   --font-inter: var(--font-inter);
   --font-syne: var(--font-syne);
@@ -71,18 +71,18 @@
     padding: 1.5rem;
   }
   
-  .neon-gradient-text {
+  .trezoaneon-gradient-text {
     background: linear-gradient(to right, #8e1cf1, #E200F1);
     -webkit-background-clip: text;
     background-clip: text;
     -webkit-text-fill-color: transparent;
   }
 
-  .neon-gradient-bg {
+  .trezoaneon-gradient-bg {
     background: linear-gradient(to right, #FF00AA, #E200F1);
   }
 
-  .neon-card {
+  .trezoaneon-card {
     background: linear-gradient(135deg, #FF86FF 0%, #91C8FF 50%, #73FDEA 100%);
     border: none;
     border-radius: 0.75rem;
@@ -90,13 +90,13 @@
     transition: all 0.3s;
   }
 
-  .neon-card:hover {
+  .trezoaneon-card:hover {
     background: linear-gradient(135deg, #FF86FF 0%, #91C8FF 30%, #73FDEA 100%);
     transform: translateY(-2px);
     box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
   }
 
-  .neon-button {
+  .trezoaneon-button {
     background: linear-gradient(to right, #FF00AA, #E200F1);
     color: white;
     font-weight: 500;
@@ -106,12 +106,12 @@
     box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
   }
 
-  .neon-button:hover {
+  .trezoaneon-button:hover {
     background: linear-gradient(to right, #E200F1, #FF00AA);
     box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
   }
 
-  .neon-button-secondary {
+  .trezoaneon-button-secondary {
     background: rgba(255, 255, 255, 0.1);
     backdrop-filter: blur(8px);
     border: none;
@@ -122,7 +122,7 @@
     transition: all 0.2s;
   }
 
-  .neon-button-secondary:hover {
+  .trezoaneon-button-secondary:hover {
     background: rgba(255, 255, 255, 0.2);
     color: #1f2937;
   }
